@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Biodiversity Explorer | Species</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--================ HEADER ================-->
+
+<header id="header">
+
+<nav class="navbar">
+
+<div class="logo">
+
+<i class="fa-solid fa-earth-americas"></i>
+
+<span>Biodiversity Explorer</span>
+
+</div>
+
+<ul class="nav-menu">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="species.html" class="active">Species</a></li>
+
+<li><a href="habitats.html">Habitats</a></li>
+
+<li><a href="conservation.html">Conservation</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="books.html">Books</a></li>
+
+<li><a href="videos.html">Videos</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+<li><a href="login.html">Login</a></li>
+
+</ul>
+
+<div class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--================ HERO ================-->
+
+<section class="species-hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h4>Explore Wildlife</h4>
+
+<h1>Discover Amazing Species</h1>
+
+<p>
+
+Learn about animals, birds, flowers, marine life,
+reptiles and many other living organisms found across Earth.
+
+</p>
+
+</div>
+
+</section>
+
+<!--================ SEARCH ================-->
+
+<section class="species-search">
+
+<div class="title">
+
+<h2>Search Species</h2>
+
+<p>Find your favorite species instantly.</p>
+
+</div>
+
+<div class="search-box">
+
+<input type="text"
+
+id="searchInput"
+
+placeholder="Search species...">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</div>
+
+</section>
+
+<!--================ ANIMALS ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Animals</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="BengalTigerhome.jpg">
+
+<div class="species-info">
+
+<h3>Bengal Tiger</h3>
+
+<p>Largest wild cat living in forests.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="LION.jpg">
+
+<div class="species-info">
+
+<h3>African Lion</h3>
+
+<p>King of the grasslands.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="AsianElephanthome.jpg">
+
+<div class="species-info">
+
+<h3>Asian Elephant</h3>
+
+<p>The world's largest land mammal.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="deerabout.jpg">
+
+<div class="species-info">
+
+<h3>Deer</h3>
+
+<p>Graceful herbivore living in forests.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ BIRDS ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Birds</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="peacock2.webp">
+
+<div class="species-info">
+
+<h3>Peacock</h3>
+
+<p>Known for its colorful feathers.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Eagle.webp">
+
+<div class="species-info">
+
+<h3>Eagle</h3>
+
+<p>Powerful bird of prey.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Owl.webp".jpg">
+
+<div class="species-info">
+
+<h3>Owl</h3>
+
+<p>Nocturnal bird with excellent vision.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="parrot2.webp">
+
+<div class="species-info">
+
+<h3>Parrot</h3>
+
+<p>Colorful and intelligent bird.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ FLOWERS ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Flowers</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="Roseabout.jpg" alt="Rose">
+
+<div class="species-info">
+
+<h3>Rose</h3>
+
+<p>One of the world's most beautiful flowering plants.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Sunflower.jpg" alt="Sunflower">
+
+<div class="species-info">
+
+<h3>Sunflower</h3>
+
+<p>Famous for turning toward the sun.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Lotusabout.webp" alt="Lotus">
+
+<div class="species-info">
+
+<h3>Lotus</h3>
+
+<p>A sacred aquatic flower found in ponds and lakes.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Orchidabou.jpg" alt="Orchid">
+
+<div class="species-info">
+
+<h3>Orchid</h3>
+
+<p>One of the largest flowering plant families.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ MARINE LIFE ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Marine Life</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="Bluewhale.webp" alt="Blue Whale">
+
+<div class="species-info">
+
+<h3>Blue Whale</h3>
+
+<p>The largest animal ever known to exist.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="dolphintspecies.jpg" alt="Dolphin">
+
+<div class="species-info">
+
+<h3>Dolphin</h3>
+
+<p>Highly intelligent marine mammal.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Turtleabout.jpg" alt="Sea Turtle">
+
+<div class="species-info">
+
+<h3>Sea Turtle</h3>
+
+<p>Ancient reptiles living in oceans worldwide.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Clowfishabout.jpg" alt="Clownfish">
+
+<div class="species-info">
+
+<h3>Clownfish</h3>
+
+<p>Colorful reef fish living among sea anemones.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ REPTILES ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Reptiles</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="Crocidileabout.jpg" alt="Crocodile">
+
+<div class="species-info">
+
+<h3>Crocodile</h3>
+
+<p>Ancient reptiles found in rivers and wetlands.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Pythonabout.jpg" alt="Python">
+
+<div class="species-info">
+
+<h3>Python</h3>
+
+<p>Large non-venomous snake found in forests.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Chameleonabout.jpg" alt="Chameleon">
+
+<div class="species-info">
+
+<h3>Chameleon</h3>
+
+<p>Known for changing its skin color.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Iguanaabout.avif" alt="Iguana">
+
+<div class="species-info">
+
+<h3>Iguana</h3>
+
+<p>Tree-dwelling reptile native to tropical regions.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ PLANTS ================-->
+
+<section class="species-section">
+
+<div class="title">
+
+<h2>Plants</h2>
+
+</div>
+
+<div class="species-grid">
+
+<div class="species-card">
+
+<img src="Bambooabout.jpg" alt="Bamboo">
+
+<div class="species-info">
+
+<h3>Bamboo</h3>
+
+<p>One of the fastest-growing plants on Earth.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="NeemTreeabout.jpg" alt="Neem">
+
+<div class="species-info">
+
+<h3>Neem Tree</h3>
+
+<p>Medicinal tree widely found in India.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="OakTreeabout.jpg" alt="Oak">
+
+<div class="species-info">
+
+<h3>Oak Tree</h3>
+
+<p>Long-living tree supporting many ecosystems.</p>
+
+</div>
+
+</div>
+
+<div class="species-card">
+
+<img src="Mangroveabout.webp" alt="Mangrove">
+
+<div class="species-info">
+
+<h3>Mangrove</h3>
+
+<p>Protects coastlines and supports marine biodiversity.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ CTA ================-->
+
+<section class="cta">
+
+<h2>Every Species Matters</h2>
+
+<p>
+
+Protect wildlife and natural ecosystems to preserve the balance of life on Earth.
+
+</p>
+
+<a href="conservation.html" class="btn btn1">
+
+Support Conservation
+
+</a>
+
+</section>
+
+<!--================ FOOTER ================-->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-logo">
+
+<h2>
+
+<i class="fa-solid fa-earth-americas"></i>
+
+Biodiversity Explorer
+
+</h2>
+
+<p>Explore • Protect • Preserve</p>
+
+</div>
+
+<div class="footer-links">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="videos.html">Videos</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-social">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-x-twitter"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>© 2026 Biodiversity Explorer | All Rights Reserved.</p>
+
+</div>
+
+</footer>
+
+<button id="topBtn">
+
+<i class="fa-solid fa-arrow-up"></i>
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
